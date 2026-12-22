@@ -1,0 +1,44 @@
+
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Flappy Finn</title>
+<style>
+body {
+  margin: 0;
+  background: #10131c;
+  color: white;
+  font-family: Arial, sans-serif;
+  text-align: center;
+}
+h1 {
+  color: #00df83;
+  font-size: 35px;
+  margin-top: 30px;
+}
+iframe {
+  width: 95%;
+  height: 80vh;
+  border: none;
+  border-radius: 15px;
+}
+button {
+  background: #00df83;
+  color: #10131c;
+  border: none;
+  padding: 18px 35px;
+  font-size: 22px;
+  font-weight: bold;
+  border-radius: 15px;
+}
+</style>
+</head>
+<body>
+<h1>🐦 Flappy Finn</h1>
+<p>Mein eigenes Flappy-Bird-Spiel!</p>
+<button onclick="document.getElementById('game').style.display='block';this.style.display='none'">SPIEL STARTEN</button>
+<iframe id="game" src="https://share.aippy.ai/p/C5rX" allow="fullscreen; autoplay" style="display:none"></iframe>
+</body>
+</html>
